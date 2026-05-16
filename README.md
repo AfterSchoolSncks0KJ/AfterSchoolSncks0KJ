@@ -1,5 +1,5 @@
 <h1 align="center">Hello 👋, I'm AfterShcoolSncks</h1>
-<h3 align="center">WHAT AM I DOING?!</h3>
+<h3 align="center"></h3>
 
 <p align="center">
     <a href="https://discord.com/users/1429886826721841212">
