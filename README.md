@@ -1,4 +1,4 @@
-<h1 align="center">Hello 👋, I'm AfterShcoolSncks</h1>
+<h1 align="center">Hello 👋, I'm AfterSchoolSncks</h1>
 <h3 align="center"></h3>
 
 <p align="center">
