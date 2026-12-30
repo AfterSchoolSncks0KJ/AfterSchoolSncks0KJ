@@ -3,7 +3,7 @@
 
 <p align="center">
     <a href="https://discord.com/users/821820086893412362">
-    <img height="80px" src="https://discord.c99.nl/widget/theme-4/1429886826721841212.png" />
+    <img height="80px" src="[https://discord.c99.nl/widget/theme-4/1429886826721841212.png](https://statusbanner.com/banner/minimal-dark/821820086893412362.svg)" />
     </a><br>
 </p>
 
