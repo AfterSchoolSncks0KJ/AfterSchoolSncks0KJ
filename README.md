@@ -2,7 +2,7 @@
 <h3 align="center"></h3>
 
 <p align="center">
-    <a href="https://discord.com/users/1429886826721841212">
+    <a href="https://discord.com/users/821820086893412362">
     <img height="80px" src="https://discord.c99.nl/widget/theme-4/1429886826721841212.png" />
     </a><br>
 </p>
