@@ -2,7 +2,7 @@
 <h3 align="center"></h3>
 
 <p align="center">
-    <a href="https://statusbanner.com/u/821820086893412362"><img src="https://statusbanner.com/banner/scenic-cover/821820086893412362.svg?animatedAvatar=1&amp;radius=40" alt="Discord status" /></a>
+    <a href="https://statusbanner.com/u/821820086893412362"><img src="https://statusbanner.com/banner/scenic-cover/821820086893412362.svg?animatedAvatar=1&amp;radius=40&amp;profileBackground=1" alt="Discord status" /></a>
 </p>
 
 <h3 align="center">🔗 Connect with me:</h3>
